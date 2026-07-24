@@ -1,1 +1,1 @@
-# Agricultural-Price-Predictor
+# Market Price Prediction of Agricultural Products                                                                                       
